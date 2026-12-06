@@ -46,8 +46,5 @@ or environment files are included. Research runs require separately sourced
 inputs with verified usage and redistribution rights; preserve their
 provenance and verify outputs using the included manifests and checksums.
 
-## Licensing
 
-No software or dataset license is selected or asserted. Confirm ownership and
-redistribution permission before making this repository public.
 
