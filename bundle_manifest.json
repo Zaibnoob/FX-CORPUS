@@ -1,0 +1,408 @@
+{
+  "candidate_type": "github-source",
+  "files": [
+    {
+      "bytes": 230,
+      "path": ".gitignore",
+      "sha256": "8662701c4f87bd9850304957b5645e101c5387487a822cb63f4c75d6de23318f"
+    },
+    {
+      "bytes": 3876,
+      "path": "docs/BENCHMARK_METHODOLOGY.md",
+      "sha256": "f08d2eca6eb58f364ac70944ad3d4d7ae7c46e4152dc2708f624ef7d2c84b0bc"
+    },
+    {
+      "bytes": 4022,
+      "path": "docs/CANDLESTICK_KNOWLEDGE.md",
+      "sha256": "dff67d25cfd0696d4124d71c8775ba90cd4c8ad538583d8a54a41b3070b26027"
+    },
+    {
+      "bytes": 2437,
+      "path": "docs/CROSS_PAIR_CORRELATIONS.md",
+      "sha256": "b3c1080a94fb1b17f174b9f13b43ad321b5077a3e05e568ec170e59a41e8a74c"
+    },
+    {
+      "bytes": 1439,
+      "path": "docs/CURRENCY_EXPOSURE.md",
+      "sha256": "2f1a29547d77a82b9c74dce38adfefa8d15ec4d562ca561ebf32751bb239ec81"
+    },
+    {
+      "bytes": 1760,
+      "path": "docs/CURRENCY_PAIR_STANDARDIZATION.md",
+      "sha256": "9881a19ae30e209dbbfedf0d382040ce4b901e00a03d718b4cb0b1030c30c3fd"
+    },
+    {
+      "bytes": 3179,
+      "path": "docs/DATA_PROVENANCE_AND_REDISTRIBUTION.md",
+      "sha256": "d404fa1ac6aac8fd93b33fdd82c6bdeba48e1373d5fc8f03c8ebccff9d71eea5"
+    },
+    {
+      "bytes": 4886,
+      "path": "docs/EVENT_TAXONOMY.md",
+      "sha256": "23f5594fa965a4d7abbf39eb7352212471c6e1993bde7fe07652516d3891383e"
+    },
+    {
+      "bytes": 7529,
+      "path": "docs/EXTRACTION_ALGORITHMS.md",
+      "sha256": "2349b0b0526b80f652c24f06ef6d127ce04031549d5e0fcac94b082e1752acc4"
+    },
+    {
+      "bytes": 5244,
+      "path": "docs/FEATURE_DICTIONARY.md",
+      "sha256": "d680482b41f98707daf0e5fc3ab2cb04057ffd7f3ba60b79f0a5ec3c847ea8de"
+    },
+    {
+      "bytes": 2514,
+      "path": "docs/INSTRUMENT_REGISTRY.md",
+      "sha256": "984195765c577faaf6cb1829c67b54d7429ce3292103b2b20bf370b8d898b77b"
+    },
+    {
+      "bytes": 2414,
+      "path": "docs/INTRABAR_UNCERTAINTY.md",
+      "sha256": "c3a267b60cbcfd725068d29668ca05ed14ecdf23528750f9faf135410bbe2b35"
+    },
+    {
+      "bytes": 3586,
+      "path": "docs/KNOWLEDGE_EXTRACTION_CLI.md",
+      "sha256": "6a812e4b8ca7934eb271aa040d001740d98d995191f49fab109a2c9378547d5f"
+    },
+    {
+      "bytes": 3552,
+      "path": "docs/LEGACY_DATA_COMPATIBILITY.md",
+      "sha256": "832c0fa6ea08f8e875491a0dc4a2370b978a30b6a112a53c3c3bf8bb7c963cc5"
+    },
+    {
+      "bytes": 2404,
+      "path": "docs/LIQUIDITY_KNOWLEDGE.md",
+      "sha256": "ab637eda81596ea5f406188f9b0c7809c4888f09981bf47fff7f6cf3d47b2b5d"
+    },
+    {
+      "bytes": 8129,
+      "path": "docs/M10_DATASET_STANDARDIZATION.md",
+      "sha256": "69ec219737d8d37df30f3f7a0798fd194fec0c061a61922ed8825498870b70c5"
+    },
+    {
+      "bytes": 10795,
+      "path": "docs/M11_OFFLINE_INGESTION.md",
+      "sha256": "19c429fa1296f65e4ee256b4f3f9fd89a3e3763181fd42ab02cbadac72e7dceb"
+    },
+    {
+      "bytes": 7561,
+      "path": "docs/M12_PIPELINE_ORCHESTRATION.md",
+      "sha256": "f723be878958ed7937bf7d28a6d0578619b828c72aacd4df3b71bdfdca025db5"
+    },
+    {
+      "bytes": 2990,
+      "path": "docs/MARKET_STRUCTURE_KNOWLEDGE.md",
+      "sha256": "93033cc3c4cfb32ccb192f9eaac1dbfd068b89b19852e1724a9af9246b12ecfb"
+    },
+    {
+      "bytes": 2187,
+      "path": "docs/MULTI_TIMEFRAME_AGGREGATION.md",
+      "sha256": "d714bd8dc810684a0e41d1f712fac521ae76e11364c0ff04172094ccc3cffa27"
+    },
+    {
+      "bytes": 1249,
+      "path": "docs/MULTI_TIMEFRAME_ALIGNMENT.md",
+      "sha256": "4aac2fc1e5487169b730f1d7d00602a04e910a7309eab97e10a2172be138d6bb"
+    },
+    {
+      "bytes": 2121,
+      "path": "docs/MULTI_TIMEFRAME_CLI.md",
+      "sha256": "3fa5bbc5dc8c1c274c93f96cf35b1b7c5254d0a3921756d84117e94cd202a450"
+    },
+    {
+      "bytes": 1353,
+      "path": "docs/MULTI_TIMEFRAME_EVENTS.md",
+      "sha256": "3226b7dc93d90322a87cd0910e84f3994e9ad435270408a2f1301c11370a962b"
+    },
+    {
+      "bytes": 1107,
+      "path": "docs/MULTI_TIMEFRAME_STRUCTURE.md",
+      "sha256": "3b5a9939e4527646624fbc99386e3c44ecdc678452550489af225b0d6e146ad1"
+    },
+    {
+      "bytes": 1398,
+      "path": "docs/MULTI_TIMEFRAME_VOLATILITY.md",
+      "sha256": "3fba613dbc63c907ec0ab37c35bddc3db3ba5a898a4f768d860a3ef90d1423d2"
+    },
+    {
+      "bytes": 6584,
+      "path": "docs/ONTOLOGY.md",
+      "sha256": "d17fe31492b68b3d13e5fde8f6fe82f67fee852230462ba6ed06aba8d66caa07"
+    },
+    {
+      "bytes": 2566,
+      "path": "docs/PRICE_ZONES.md",
+      "sha256": "5805091e20ef30d12f8522a54d75d7e8eb1534eb2068cc1abe15698837f83895"
+    },
+    {
+      "bytes": 2065,
+      "path": "docs/PROJECT_RENAME_COMPATIBILITY.md",
+      "sha256": "e180fb1f3ba26415386a609fbd315a0d8f5ca662bebb7ee72d50121d6f776333"
+    },
+    {
+      "bytes": 1448,
+      "path": "docs/RELATIONSHIP_CHANGE_DETECTION.md",
+      "sha256": "34dd3c42ae201109677f36a32767698c78411d65478da9dd67beaeea7920d1c7"
+    },
+    {
+      "bytes": 3078,
+      "path": "docs/RELATIONSHIPS.md",
+      "sha256": "9b1e80a967bad9a45199ec11c60854f22a46e7c6aaa38f01529521df43feb7ab"
+    },
+    {
+      "bytes": 12828,
+      "path": "docs/SCHEMA_REFERENCE.md",
+      "sha256": "4661219544de9e7d8197ceecc27c7db4e0994ab5a7dd81ba5e0e845e719937cd"
+    },
+    {
+      "bytes": 2050,
+      "path": "EXCLUSIONS.md",
+      "sha256": "294d8776ac88952b7b126d67d7d713a1a79b265642c2656333bba52865460592"
+    },
+    {
+      "bytes": 162,
+      "path": "fx_jits/__init__.py",
+      "sha256": "3adcef235af2c8f5582e0eb61f66697dcda4c20ff4b4242fb0094d83f69ad0f9"
+    },
+    {
+      "bytes": 6818,
+      "path": "fx_jits/anomaly_detection.py",
+      "sha256": "bcec457e0eed19c9bf37055ceb08693dee89984cbaf4de0de12491c9d5777751"
+    },
+    {
+      "bytes": 20172,
+      "path": "fx_jits/benchmarking.py",
+      "sha256": "2320a1cc0adaba963f89f4ef81eeb55a8c75693c69892894f83a533b79ad17d1"
+    },
+    {
+      "bytes": 9019,
+      "path": "fx_jits/candlestick_patterns.py",
+      "sha256": "fc861226c09ae1ae706533cf1422b43d7ad9962ffcbb5b73f74844dfa68c4216"
+    },
+    {
+      "bytes": 93002,
+      "path": "fx_jits/cli.py",
+      "sha256": "1919b8241b03e59791df22d080007f6b136a4b84fd241716b1a7c80806047303"
+    },
+    {
+      "bytes": 2793,
+      "path": "fx_jits/config.py",
+      "sha256": "9ed0e5ef732e75662e71754d336fe8ca0aa319af44ba9f2ac18a0c3ee23ddd59"
+    },
+    {
+      "bytes": 8681,
+      "path": "fx_jits/coverage_analysis.py",
+      "sha256": "e98d722f2031367156f829b8dbfa8b4ce19fc04964a0d44a4c8013b979acd10d"
+    },
+    {
+      "bytes": 3251,
+      "path": "fx_jits/currency_pairs.py",
+      "sha256": "49571436fb5a3bf5b72e40cc2db719d22c1017d8ab61bba2cf07e13577bdb5d4"
+    },
+    {
+      "bytes": 4592,
+      "path": "fx_jits/data_quality.py",
+      "sha256": "fece02e74f8c5256a2f2382105fa64c46a481f0c03a6924befff07b8593fd38d"
+    },
+    {
+      "bytes": 67460,
+      "path": "fx_jits/dataset_engineering.py",
+      "sha256": "86592ffc75369c67ae017b5da95c831f5f53f9e380650b574b716e3c9175baf5"
+    },
+    {
+      "bytes": 5439,
+      "path": "fx_jits/feature_engineering.py",
+      "sha256": "517cdf661852527e302b81f182e868a3db463e103a03bc683d50953351cd8adb"
+    },
+    {
+      "bytes": 16102,
+      "path": "fx_jits/finalization.py",
+      "sha256": "24fb57150a7b29eafff00b52d0032a9cc35d4c08a3008e8aa02b2756c46f6b22"
+    },
+    {
+      "bytes": 5116,
+      "path": "fx_jits/hf_publication.py",
+      "sha256": "64cb7a531e4b73b9a5a5830a3212f38cdcdbd6cac84851f4f3c92bd081b6eec7"
+    },
+    {
+      "bytes": 18909,
+      "path": "fx_jits/hf_readiness.py",
+      "sha256": "9fbcdd40c296265267accf00eab828142f4943f132aa6f2f56f2f1d05724fe23"
+    },
+    {
+      "bytes": 4282,
+      "path": "fx_jits/indicators.py",
+      "sha256": "3229457f50ccda1fafead5268d9e465e3758375d69101e203a26a464d763c46c"
+    },
+    {
+      "bytes": 6360,
+      "path": "fx_jits/ingestion.py",
+      "sha256": "050628e7a91d8aee2046623dbc40e9be36e2d5262add6140c85fa0478907902f"
+    },
+    {
+      "bytes": 7095,
+      "path": "fx_jits/instrument_registry.py",
+      "sha256": "9f4031c48aae48961c089b43595e997716448a74e4001b03ad711c957e6c7bed"
+    },
+    {
+      "bytes": 18731,
+      "path": "fx_jits/knowledge_events.py",
+      "sha256": "998d4810d91b9e0c4316f68f59a05d8a3294fe718a9a6ad065f2b4c0f2f2a5b9"
+    },
+    {
+      "bytes": 60821,
+      "path": "fx_jits/knowledge_extraction.py",
+      "sha256": "e70130bb51e00a1ceb3a20c110f6435ebe64ad5e21b69a492e55b01197ecc7e2"
+    },
+    {
+      "bytes": 18731,
+      "path": "fx_jits/knowledge_pipeline.py",
+      "sha256": "3fec9895c6dd8b4dcdb5d3c99953ddbc24b5be2060eabec1adff9626ebf4063b"
+    },
+    {
+      "bytes": 13477,
+      "path": "fx_jits/legacy_compatibility.py",
+      "sha256": "3d3c7ab01c39cdf4c7f762842f5f881bc77d605ed3ec249464a34c0e2c1957b3"
+    },
+    {
+      "bytes": 17666,
+      "path": "fx_jits/m11_integration.py",
+      "sha256": "356a15d5252fb614188c04f3cc7b37b503eeeb80bd8cc4eb3ded37981be00c12"
+    },
+    {
+      "bytes": 7876,
+      "path": "fx_jits/market_structure.py",
+      "sha256": "e1f46de355bb245c379371e3f3f2c6ab569e3b991c7d7950fa603d7c273c8391"
+    },
+    {
+      "bytes": 5722,
+      "path": "fx_jits/ml_dataset.py",
+      "sha256": "2bbf149b79f35e0ef9fdaf874a4c60eac845b53696dd76ceaada6c787b3197fd"
+    },
+    {
+      "bytes": 7423,
+      "path": "fx_jits/ml_evaluation.py",
+      "sha256": "baca3c271a1ed705811f3ad4dff7240fe3a5f7508d92d403f8f280a35f6febf1"
+    },
+    {
+      "bytes": 4259,
+      "path": "fx_jits/ml_output.py",
+      "sha256": "20dd12ceb51d0bd182e049168a22b0a6af346fbe72c3230f6e1328db1f6b59bc"
+    },
+    {
+      "bytes": 3265,
+      "path": "fx_jits/model_management.py",
+      "sha256": "03f880c7a662c7524799c824f6af37c1024776de7bfa448d57c77910483fbad0"
+    },
+    {
+      "bytes": 2394,
+      "path": "fx_jits/models.py",
+      "sha256": "447d0b3d858348676a4fb62cf8e97ca3c71325fa019b6e8b4cde3b5b2b5f58ca"
+    },
+    {
+      "bytes": 65331,
+      "path": "fx_jits/multi_timeframe.py",
+      "sha256": "1689818e61d6e84ec3d6d843b3a29a5ab93a01a6cf46d77ad2d7e3265fe541e9"
+    },
+    {
+      "bytes": 74870,
+      "path": "fx_jits/offline_ingestion.py",
+      "sha256": "a8c63fb745d05104599210e558d056ef6a9f07cd01b4dc8313233b2a362810df"
+    },
+    {
+      "bytes": 33967,
+      "path": "fx_jits/ontology.py",
+      "sha256": "d9b0ab1d9769966b7722aabdde1458425d754da2dd958e6825baa8fbfbbe55f8"
+    },
+    {
+      "bytes": 10401,
+      "path": "fx_jits/ontology_io.py",
+      "sha256": "7831a7fea012243ef665310d8ee77260cf895cec46500b39af16a5e41af118f7"
+    },
+    {
+      "bytes": 45918,
+      "path": "fx_jits/pipeline_engine.py",
+      "sha256": "61961c53076f79d366a963db1760ca21af22c0568d251ce12eff869c3609d968"
+    },
+    {
+      "bytes": 11616,
+      "path": "fx_jits/pipeline_models.py",
+      "sha256": "5828c3cf22957f8e8993756b8c3d5b56240a2b98a5d4f43ef36ada84421eadc8"
+    },
+    {
+      "bytes": 35742,
+      "path": "fx_jits/pipeline_stages.py",
+      "sha256": "b90f2ed4450c327aca5156a6c9955f30b5fc33b795854a0beec85482d0c145b4"
+    },
+    {
+      "bytes": 6961,
+      "path": "fx_jits/provider.py",
+      "sha256": "a20a731870a91670290340dfb5f8a9567f59d05a059d955731fe26759faaab19"
+    },
+    {
+      "bytes": 7295,
+      "path": "fx_jits/regime_detection.py",
+      "sha256": "284cad692f904ed9244e6a10c764f5c09a04032ed4333d733d85ed51acbf258f"
+    },
+    {
+      "bytes": 16191,
+      "path": "fx_jits/relationship_models.py",
+      "sha256": "ae76b9be48a15271f218cac74db890de753413aaff80ecb57656bf2f9bab466c"
+    },
+    {
+      "bytes": 52569,
+      "path": "fx_jits/relationships.py",
+      "sha256": "fb7190273018a83843048afdd8c1fed3d5c66c46e810ae5ecefc73c41bae08db"
+    },
+    {
+      "bytes": 44070,
+      "path": "fx_jits/release_engineering.py",
+      "sha256": "78ddb078b8d575350e0e68e0dfa73f5630343d750c171bfd0bb2e77410a12427"
+    },
+    {
+      "bytes": 16926,
+      "path": "fx_jits/research_analytics.py",
+      "sha256": "b598945c875b3b856bd905e39a1303de0e5feb566b77885878ee9026675bdd0c"
+    },
+    {
+      "bytes": 4980,
+      "path": "fx_jits/storage.py",
+      "sha256": "e3335b74b8b39899d1ac07f74039877c043e21a5d4fb1c5a147fdf96843dccb5"
+    },
+    {
+      "bytes": 5497,
+      "path": "fx_jits/temporal_integrity.py",
+      "sha256": "0c2f1190270b3996e78245c0c2012c1f3cae9a789036209b4f43787457224664"
+    },
+    {
+      "bytes": 15460,
+      "path": "fx_jits/timeframe_models.py",
+      "sha256": "3a280e495078c7eab01b4d0cd79d83d9a4e340600d7b1358eeb7912ad126e7e0"
+    },
+    {
+      "bytes": 685,
+      "path": "pyproject.toml",
+      "sha256": "bb20a9d048e06544174aaf89f138aa262c9b50485ecb7d46be376b1ff5b86322"
+    },
+    {
+      "bytes": 2065,
+      "path": "README.md",
+      "sha256": "cb95a15ef22d74897e1a2d9ece6f38e8fc32ab04cb1d8bdd1f0e77443bcd6b30"
+    },
+    {
+      "bytes": 196,
+      "path": "requirements.txt",
+      "sha256": "71c0419c34201def424d06ce22b2a8d8d1d02ea544bbf7b1f47becac0f657ed1"
+    }
+  ],
+  "format": "fx-corpus-github-source-v1",
+  "license_asserted": false,
+  "market_data_derivatives_included": false,
+  "market_data_included": false,
+  "project_name": "FX-CORPUS",
+  "source_bundle": "hf-public-safe-framework",
+  "source_bundle_manifest_sha256": "5c04d1273e0bbee4abd926592a5153be302d715ad06cb2a33b76adb5bea0434a",
+  "synthetic_fixtures_included": false
+}
